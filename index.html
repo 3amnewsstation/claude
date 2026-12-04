@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3AM News Station — The Manhattan Bombing and the Hunt for Martin Axe</title>
+<meta name="description" content="A fan-made lore archive from the fictional 3AM News Station in Bloodshot (2020): the Manhattan bombing and the hunt for Martin Axe.">
+<meta property="og:title" content="3AM News Station">
+<meta property="og:description" content="Fan-made lore archive: the Manhattan bombing and the hunt for Martin Axe.">
+<meta property="og:image" content="https://3amnewsstation.com/Bloodshot.2020.png">
+<meta name="theme-color" content="#0f1622">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:dark;
+  --studio:#0f1622;
+  --desk:#182233;
+  --paper:#ebe7de;
+  --wire:#98a2b3;
+  --chyron:#d62828;
+  --amber:#f0a93b;
+  --display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;
+  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--studio);color:var(--paper);font-family:var(--body);font-size:1.125rem;line-height:1.65;padding-bottom:3.5rem}
+a{color:var(--amber)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+
+/* Masthead */
+.mast{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.1rem 0;border-bottom:1px solid #263248}
+.logo{font-family:var(--display);font-weight:800;font-size:1.7rem;letter-spacing:.02em;margin:0}
+.logo span{background:var(--chyron);padding:0 .4rem;margin-right:.35rem}
+.clock{font-family:var(--display);font-weight:600;font-size:1.15rem;color:var(--amber)}
+
+/* Hero: the broadcast frame */
+.hero{padding:clamp(2.5rem,8vw,6rem) 0 clamp(2rem,6vw,4rem)}
+.chyron{display:inline-block;font-family:var(--display);font-weight:800;font-size:1.1rem;background:var(--chyron);color:#fff;padding:.15rem .8rem;margin:0 0 1rem}
+.hero h1{font-family:var(--display);font-weight:800;font-size:clamp(3rem,10vw,7.5rem);line-height:.92;margin:0 0 1.5rem;max-width:14ch}
+.hero p{max-width:38rem;color:#d4d0c7;margin:0 0 1.5rem}
+.jump{display:flex;flex-wrap:wrap;gap:.75rem}
+.jump a{font-family:var(--display);font-weight:600;font-size:1.15rem;text-decoration:none;color:var(--paper);border:1px solid var(--wire);padding:.45rem 1rem}
+.jump a:hover{background:var(--desk)}
+
+/* Sections */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0;border-top:1px solid #263248}
+h2{font-family:var(--display);font-weight:800;font-size:clamp(2rem,5vw,3.2rem);line-height:1;margin:0 0 1.5rem}
+.lede{max-width:38rem;color:#d4d0c7}
+
+/* Timeline of the night (genuinely sequential) */
+.log{list-style:none;margin:2rem 0 0;padding:0;max-width:44rem}
+.log li{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid #263248}
+.log time{font-family:var(--display);font-weight:600;font-size:1.25rem;color:var(--amber)}
+.log h3{font-family:var(--display);font-weight:600;font-size:1.35rem;margin:0 0 .15rem}
+.log p{margin:0;color:#d4d0c7}
+
+/* Axe file */
+.file{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.card{background:var(--desk);padding:1.5rem;border-left:5px solid var(--chyron)}
+.card h3{font-family:var(--display);font-weight:600;font-size:1.4rem;margin:0 0 .75rem}
+.card dl{margin:0}
+.card dt{font-family:var(--display);font-weight:600;color:var(--wire);margin-top:.75rem}
+.card dd{margin:0}
+
+footer{border-top:1px solid #263248;padding:2rem 0;color:var(--wire);font-size:.95rem}
+footer p{max-width:44rem;margin:0 0 .5rem}
+
+/* The one memorable element: the ticker */
+.ticker{position:fixed;left:0;right:0;bottom:0;height:3rem;background:var(--chyron);color:#fff;display:flex;align-items:center;overflow:hidden;z-index:5}
+.ticker b{font-family:var(--display);font-weight:800;font-size:1.2rem;background:#fff;color:var(--chyron);padding:0 .9rem;height:100%;display:flex;align-items:center;flex:none}
+.track{white-space:nowrap;font-family:var(--display);font-weight:600;font-size:1.2rem;animation:scroll 55s linear infinite;padding-left:100%}
+@keyframes scroll{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.track{animation:none;padding-left:1rem;overflow-x:auto}html{scroll-behavior:auto}}
+
+@media (max-width:48rem){
+  .file{grid-template-columns:1fr}
+  .log li{grid-template-columns:4.5rem 1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="mast">
+    <p class="logo"><span>3AM</span>News Station</p>
+    <div class="clock" aria-label="Broadcast time">3:00 AM</div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="chyron">BREAKING</p>
+    <h1>Manhattan after the blast</h1>
+    <p>You’re watching the overnight desk. This archive collects what the 3AM News Station reported on the Manhattan bombing, and everything known about the hunt for Martin Axe.</p>
+    <nav class="jump" aria-label="Sections">
+      <a href="#night">Read the timeline</a>
+      <a href="#axe">Open the Axe file</a>
+    </nav>
+  </div>
+
+  <section id="night">
+    <div class="wrap">
+      <h2>The night of the bombing</h2>
+      <p class="lede">Reports as they came in, oldest first. Times are broadcast time; edit each entry to match the story you want to tell.</p>
+      <ol class="log">
+        <li>
+          <time>2:41 AM</time>
+          <div><h3>Explosion reported downtown</h3><p>First calls reach emergency services from residents near the blast site. Cause unknown.</p></div>
+        </li>
+        <li>
+          <time>2:58 AM</time>
+          <div><h3>Streets closed across the district</h3><p>Police seal off several blocks as crews search the surrounding buildings.</p></div>
+        </li>
+        <li>
+          <time>3:20 AM</time>
+          <div><h3>Officials call it deliberate</h3><p>Authorities confirm the blast was a bombing and open a federal investigation.</p></div>
+        </li>
+        <li>
+          <time>4:05 AM</time>
+          <div><h3>A name surfaces</h3><p>Investigators identify a person of interest: Martin Axe.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="axe">
+    <div class="wrap">
+      <h2>The hunt for Martin Axe</h2>
+      <div class="file">
+        <p class="lede">The investigation narrows quickly, but the man at the center of it stays out of reach. This file tracks what the station has confirmed, and what it hasn’t.</p>
+        <aside class="card" aria-label="Case summary">
+          <h3>Case summary</h3>
+          <dl>
+            <dt>Subject</dt><dd>Martin Axe</dd>
+            <dt>Incident</dt><dd>Manhattan bombing</dd>
+            <dt>Status</dt><dd>Wanted for questioning</dd>
+            <dt>Last confirmed sighting</dt><dd>Add from your lore notes</dd>
+          </dl>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>3AM News Station is a fictional news outlet from the film <em>Bloodshot</em> (2020). This is an unofficial fan project and is not affiliated with the film’s makers or studios.</p>
+    <p>3amnewsstation.com</p>
+  </div>
+</footer>
+
+<div class="ticker" role="marquee" aria-label="News ticker">
+  <b>3AM</b>
+  <div class="track">Manhattan bombing: investigation continues &nbsp;•&nbsp; Martin Axe sought for questioning &nbsp;•&nbsp; Overnight desk stays on air &nbsp;•&nbsp; More updates as they come in</div>
+</div>
+
+</body>
+</html>
